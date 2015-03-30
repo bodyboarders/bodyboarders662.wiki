@@ -1,0 +1,1 @@
+[662 Mini Kick Board 21" body boards ](https://www.youtube.com/watch?v=l_Ct8_zoYAY)
