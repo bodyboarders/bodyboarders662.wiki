@@ -1,0 +1,1 @@
+[Custom X X6 body boards ](https://www.youtube.com/watch?v=NXkIJ_DGog8)
