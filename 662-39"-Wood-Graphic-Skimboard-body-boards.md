@@ -1,0 +1,1 @@
+[662 39" Wood Graphic Skimboard body boards ](https://www.youtube.com/watch?v=m5mQUr3dmO4)
