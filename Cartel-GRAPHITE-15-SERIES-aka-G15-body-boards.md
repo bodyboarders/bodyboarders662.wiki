@@ -1,0 +1,1 @@
+[Cartel GRAPHITE 15 SERIES aka G15 body boards ](https://www.youtube.com/watch?v=wJTPQjT2JAY)
