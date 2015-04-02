@@ -1,0 +1,1 @@
+[VS Jake Stone Parabolic body boards ](https://www.youtube.com/watch?v=mdY5kA0QflY)
